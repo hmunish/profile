@@ -13,11 +13,18 @@ import {
 
 const experiences = [
   {
-    position: "Software Engineer",
+    position: "Full-Stack Developer",
+    company: "Bombay Design Centre",
+    description:"Develop, maintain, and scale the public web platform and B2B portal for Bharat Connect, building responsive user interfaces with React and robust backend services with Node.js and PHP.",
+    startYear: 2026,
+  },
+  {
+    position: "Full-Stack Developer",
     company: "Fourth Pointer Services Pvt Ltd",
     description:
       "Develop and maintain dynamic, scalable web applications using AngularJS, NestJS, and Laravel, focusing on creating responsive user interfaces, optimizing backend functionality, and ensuring seamless integration across platforms.",
     startYear: 2024,
+    endYear: 2026,
   },
   {
     position: "Website Developer",
